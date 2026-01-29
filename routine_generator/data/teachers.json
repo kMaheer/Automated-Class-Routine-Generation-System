@@ -1,0 +1,123 @@
+[
+  {
+    "full_name": "Dr. Ahmed Hassan",
+    "short_name": "Dr.A",
+    "seniority_level": 5,
+    "rank": "Professor",
+    "max_hours_per_week": 16,
+    "preferred_time_slots": [
+      {
+        "start_time": "09:00",
+        "end_time": "11:00"
+      },
+      {
+        "start_time": "14:00",
+        "end_time": "16:00"
+      }
+    ]
+  },
+  {
+    "full_name": "Dr. Fatima Khan",
+    "short_name": "Dr.F",
+    "seniority_level": 4,
+    "rank": "Associate Prof",
+    "max_hours_per_week": 18,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Mohammad Ali",
+    "short_name": "Dr.M",
+    "seniority_level": 3,
+    "rank": "Assistant Prof",
+    "max_hours_per_week": 20,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Mr. Hassan Ibrahim",
+    "short_name": "Mr.H",
+    "seniority_level": 2,
+    "rank": "Lecturer",
+    "max_hours_per_week": 22,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Ms. Zainab Ahmed",
+    "short_name": "Ms.Z",
+    "seniority_level": 3,
+    "rank": "Assistant Prof",
+    "max_hours_per_week": 20,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Mr. Karim Khan",
+    "short_name": "Mr.K",
+    "seniority_level": 1,
+    "rank": "Lecturer",
+    "max_hours_per_week": 22,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Sarah Johnson",
+    "short_name": "Dr.S",
+    "seniority_level": 4,
+    "rank": "Associate Prof",
+    "max_hours_per_week": 18,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Mr. Ahmed Patel",
+    "short_name": "Mr.P",
+    "seniority_level": 2,
+    "rank": "Lecturer",
+    "max_hours_per_week": 22,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Aloke Kumar Mozumder",
+    "short_name": "AKM",
+    "seniority_level": 5,
+    "rank": "Professor",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Mohammad Nasim Hasan",
+    "short_name": "MNH",
+    "seniority_level": 6,
+    "rank": "Professor",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Md. Ashiqur Rahman",
+    "short_name": "MAR",
+    "seniority_level": 4,
+    "rank": "Professor",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Md. Jawad Ul Islam",
+    "short_name": "JUI",
+    "seniority_level": 6,
+    "rank": "Lecturer",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Sheikh Mohammad Shavik",
+    "short_name": "SMS",
+    "seniority_level": 3,
+    "rank": "Associate Prof",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  },
+  {
+    "full_name": "Dr. Mohammad Jellur Rahman",
+    "short_name": "MJR",
+    "seniority_level": 3,
+    "rank": "Professor",
+    "max_hours_per_week": 15,
+    "preferred_time_slots": []
+  }
+]

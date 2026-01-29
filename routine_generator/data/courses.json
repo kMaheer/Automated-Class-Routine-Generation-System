@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Database Management Systems",
+    "short_code": "CS301",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Web Development",
+    "short_code": "CS302",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Data Structures",
+    "short_code": "CS201",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Operating Systems",
+    "short_code": "CS401",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Algorithms",
+    "short_code": "CS202",
+    "credit_hours": 3,
+    "required_duration": 1,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Database Lab",
+    "short_code": "CS311",
+    "credit_hours": 2,
+    "required_duration": 2,
+    "required_room_type": "lab"
+  },
+  {
+    "title": "Web Development Lab",
+    "short_code": "CS312",
+    "credit_hours": 2,
+    "required_duration": 2,
+    "required_room_type": "computer lab"
+  },
+  {
+    "title": "System Administration",
+    "short_code": "CS403",
+    "credit_hours": 3,
+    "required_duration": 1,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Software Engineering",
+    "short_code": "CS404",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Mobile App Development",
+    "short_code": "CS405",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "computer lab"
+  },
+  {
+    "title": "Artificial Intelligence",
+    "short_code": "CS501",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Machine Learning",
+    "short_code": "CS502",
+    "credit_hours": 3,
+    "required_duration": 2,
+    "required_room_type": "computer lab"
+  },
+  {
+    "title": "Introduction to Mechanical Engineering",
+    "short_code": "ME 512",
+    "credit_hours": 3,
+    "required_duration": 1,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Introduction to EEE",
+    "short_code": "EEE 109",
+    "credit_hours": 3,
+    "required_duration": 1,
+    "required_room_type": "theory"
+  },
+  {
+    "title": "Pyhsics Basic Course",
+    "short_code": "PHY 101",
+    "credit_hours": 3,
+    "required_duration": 1,
+    "required_room_type": "theory"
+  }
+]

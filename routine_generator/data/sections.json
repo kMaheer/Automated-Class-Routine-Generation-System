@@ -1,0 +1,44 @@
+[
+  {
+    "name": "CS-A (Morning)",
+    "num_students": 40,
+    "home_classroom_code": "R101",
+    "subsections": 1
+  },
+  {
+    "name": "CS-B (Morning)",
+    "num_students": 35,
+    "home_classroom_code": "R102",
+    "subsections": 1
+  },
+  {
+    "name": "CS-C (Afternoon)",
+    "num_students": 42,
+    "home_classroom_code": "R103",
+    "subsections": 1
+  },
+  {
+    "name": "CS-D (Afternoon)",
+    "num_students": 38,
+    "home_classroom_code": "R101",
+    "subsections": 1
+  },
+  {
+    "name": "IT-A (Morning)",
+    "num_students": 50,
+    "home_classroom_code": "R102",
+    "subsections": 2
+  },
+  {
+    "name": "IT-B (Afternoon)",
+    "num_students": 48,
+    "home_classroom_code": "R103",
+    "subsections": 2
+  },
+  {
+    "name": "ME 2024 Sec C",
+    "num_students": 60,
+    "home_classroom_code": "ME 512",
+    "subsections": 2
+  }
+]

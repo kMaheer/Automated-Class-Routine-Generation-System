@@ -1,0 +1,208 @@
+{
+  "entries": [
+    {
+      "day": "Tuesday",
+      "time_slot": {
+        "start_time": "08:00",
+        "end_time": "08:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "ME 512",
+      "teacher_short_name": "MAR",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Monday",
+      "time_slot": {
+        "start_time": "08:00",
+        "end_time": "08:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "ME 512",
+      "teacher_short_name": "MAR",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Thursday",
+      "time_slot": {
+        "start_time": "08:00",
+        "end_time": "08:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "ME 512",
+      "teacher_short_name": "MAR",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Monday",
+      "time_slot": {
+        "start_time": "11:00",
+        "end_time": "11:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "EEE 109",
+      "teacher_short_name": "JUI",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Thursday",
+      "time_slot": {
+        "start_time": "11:00",
+        "end_time": "11:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "EEE 109",
+      "teacher_short_name": "JUI",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Saturday",
+      "time_slot": {
+        "start_time": "08:00",
+        "end_time": "08:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "PHY 101",
+      "teacher_short_name": "MJR",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Wednesday",
+      "time_slot": {
+        "start_time": "08:00",
+        "end_time": "08:50"
+      },
+      "section_name": "ME 2024 Sec C",
+      "course_code": "PHY 101",
+      "teacher_short_name": "MJR",
+      "classroom_code": "ME 512"
+    },
+    {
+      "day": "Wednesday",
+      "time_slot": {
+        "start_time": "09:00",
+        "end_time": "09:50"
+      },
+      "section_name": "CS-D (Afternoon)",
+      "course_code": "CS201",
+      "teacher_short_name": "Dr.M",
+      "classroom_code": "R101"
+    },
+    {
+      "day": "Friday",
+      "time_slot": {
+        "start_time": "09:00",
+        "end_time": "09:50"
+      },
+      "section_name": "CS-D (Afternoon)",
+      "course_code": "CS201",
+      "teacher_short_name": "Dr.M",
+      "classroom_code": "R101"
+    }
+  ],
+  "conflicts": [],
+  "course_assignments": [
+    {
+      "course_code": "ME 512",
+      "section_name": "ME 2024 Sec C",
+      "teacher_short_name": "MAR",
+      "sessions_per_week": 3,
+      "scheduled_slots": [
+        {
+          "day": "Tuesday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        },
+        {
+          "day": "Monday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        },
+        {
+          "day": "Thursday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "EEE 109",
+      "section_name": "ME 2024 Sec C",
+      "teacher_short_name": "JUI",
+      "sessions_per_week": 3,
+      "scheduled_slots": [
+        {
+          "day": "Monday",
+          "time_slot": {
+            "start_time": "11:00",
+            "end_time": "11:50"
+          }
+        },
+        {
+          "day": "Thursday",
+          "time_slot": {
+            "start_time": "11:00",
+            "end_time": "11:50"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "PHY 101",
+      "section_name": "ME 2024 Sec C",
+      "teacher_short_name": "MJR",
+      "sessions_per_week": 3,
+      "scheduled_slots": [
+        {
+          "day": "Monday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        },
+        {
+          "day": "Saturday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        },
+        {
+          "day": "Wednesday",
+          "time_slot": {
+            "start_time": "08:00",
+            "end_time": "08:50"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "CS201",
+      "section_name": "CS-D (Afternoon)",
+      "teacher_short_name": "Dr.M",
+      "sessions_per_week": 3,
+      "scheduled_slots": [
+        {
+          "day": "Wednesday",
+          "time_slot": {
+            "start_time": "09:00",
+            "end_time": "09:50"
+          }
+        },
+        {
+          "day": "Friday",
+          "time_slot": {
+            "start_time": "09:00",
+            "end_time": "09:50"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "full_name": "Room 101",
+    "short_code": "R101",
+    "capacity": 50,
+    "room_type": "theory"
+  },
+  {
+    "full_name": "Room 102",
+    "short_code": "R102",
+    "capacity": 50,
+    "room_type": "theory"
+  },
+  {
+    "full_name": "Room 103",
+    "short_code": "R103",
+    "capacity": 60,
+    "room_type": "theory"
+  },
+  {
+    "full_name": "Lab 201",
+    "short_code": "L201",
+    "capacity": 30,
+    "room_type": "lab"
+  },
+  {
+    "full_name": "Computer Lab 301",
+    "short_code": "CL301",
+    "capacity": 25,
+    "room_type": "computer lab"
+  },
+  {
+    "full_name": "Hall A",
+    "short_code": "HA",
+    "capacity": 150,
+    "room_type": "general classroom"
+  },
+  {
+    "full_name": "Mechanical Engineering 512",
+    "short_code": "ME 512",
+    "capacity": 65,
+    "room_type": "theory"
+  }
+]
